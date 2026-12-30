@@ -1,0 +1,15 @@
+bus_limits:
+  max_eth_latency_ms: 5.0
+  max_eth_jitter_ms: 2.0
+  max_packet_loss_pct: 0.5
+can_messages:
+  - arb_id: 0x101
+    name: "ADAS_Radar_ObjectList"
+    is_fd: true
+    expected_dlc: 16
+    cycle_ms: 20
+  - arb_id: 0x205
+    name: "ECU_Steering_Status"
+    is_fd: false
+    expected_dlc: 8
+    cycle_ms: 10
