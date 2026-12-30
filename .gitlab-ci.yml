@@ -1,0 +1,12 @@
+stages:
+  - ecu_validation
+test_can_and_eth:
+  stage: ecu_validation
+  image: python:3.11-slim
+  script:
+    - pip install -r requirements.txt
+    - pytest -v --junitxml=reports/ecu_junit.xml
+  artifacts:
+    when: always
+    reports:
+      junit: reports/ecu_junit.xml
